@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "templates": {
+    "chest": {
+      "warmup": ["肩绕环", "弹力带外旋", "俯卧撑", "主推动作预热组"],
+      "main_slots": [
+        {"slot": "main_press", "muscle": "chest", "exercise_type": "compound", "sets": 4},
+        {"slot": "assistant_press", "muscle": "chest", "exercise_type": "compound", "sets": 3},
+        {"slot": "isolation_fly", "muscle": "chest", "exercise_type": "isolation", "sets": 3}
+      ],
+      "stretch": ["门框胸部拉伸", "胸小肌放松", "胸椎伸展"]
+    },
+    "back": {
+      "warmup": ["肩胛绕环", "弹力带下拉", "Band Pull Apart", "主拉动作预热组"],
+      "main_slots": [
+        {"slot": "vertical_pull", "muscle": "back", "exercise_type": "compound", "sets": 4},
+        {"slot": "horizontal_pull", "muscle": "back", "exercise_type": "compound", "sets": 4},
+        {"slot": "rear_delt_or_upper_back", "muscle": "rear_deltoid", "exercise_type": "isolation", "sets": 3}
+      ],
+      "stretch": ["背阔肌拉伸", "胸椎旋转", "斜方肌放松"]
+    },
+    "shoulder": {
+      "warmup": ["肩绕环", "弹力带外旋", "Band Pull Apart", "轻重量肩推预热组"],
+      "main_slots": [
+        {"slot": "overhead_press", "muscle": "shoulder", "exercise_type": "compound", "sets": 4},
+        {"slot": "lateral_raise", "muscle": "shoulder", "exercise_type": "isolation", "sets": 4},
+        {"slot": "rear_delt", "muscle": "rear_deltoid", "exercise_type": "isolation", "sets": 3}
+      ],
+      "stretch": ["肩前束拉伸", "肩后束拉伸", "胸椎活动"]
+    },
+    "legs": {
+      "warmup": ["髋环绕", "徒手深蹲", "动态弓步", "主腿部动作预热组"],
+      "main_slots": [
+        {"slot": "knee_dominant", "muscle": "legs", "exercise_type": "compound", "sets": 4},
+        {"slot": "hip_or_secondary", "muscle": "legs", "exercise_type": "compound", "sets": 3},
+        {"slot": "leg_isolation", "muscle": "legs", "exercise_type": "isolation", "sets": 3}
+      ],
+      "stretch": ["股四头肌拉伸", "臀部拉伸", "髋屈肌拉伸"]
+    },
+    "chest-shoulder": {
+      "warmup": ["肩绕环", "弹力带外旋", "Band Pull Apart", "俯卧撑", "主推动作预热组"],
+      "main_slots": [
+        {"slot": "main_chest_press", "muscle": "chest", "exercise_type": "compound", "sets": 4},
+        {"slot": "assistant_chest_press", "muscle": "chest", "exercise_type": "compound", "sets": 3},
+        {"slot": "shoulder_press", "muscle": "shoulder", "exercise_type": "compound", "sets": 3},
+        {"slot": "chest_isolation", "muscle": "chest", "exercise_type": "isolation", "sets": 3},
+        {"slot": "lateral_raise", "muscle": "shoulder", "exercise_type": "isolation", "sets": 3},
+        {"slot": "rear_delt_health", "muscle": "rear_deltoid", "exercise_type": "isolation", "sets": 3}
+      ],
+      "stretch": ["胸部拉伸", "肩前束拉伸", "肩后束拉伸", "胸椎活动"]
+    }
+  }
+}

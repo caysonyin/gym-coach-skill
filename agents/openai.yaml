@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gym Coach Skill"
+  short_description: "Plan, log, and improve strength workouts"
+  default_prompt: "Use $gym-coach-skill to plan today's chest and shoulder workout and log my results."

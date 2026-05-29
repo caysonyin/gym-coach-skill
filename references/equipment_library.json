@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "equipment": [
+    {
+      "id": "bodyweight",
+      "name_zh": "自重",
+      "name_en": "Bodyweight",
+      "environment": ["gym", "non_gym"]
+    },
+    {
+      "id": "resistance_band",
+      "name_zh": "弹力带",
+      "name_en": "Resistance Band",
+      "environment": ["gym", "non_gym"]
+    },
+    {
+      "id": "dumbbell",
+      "name_zh": "哑铃",
+      "name_en": "Dumbbell",
+      "environment": ["gym", "non_gym"]
+    },
+    {
+      "id": "barbell",
+      "name_zh": "杠铃",
+      "name_en": "Barbell",
+      "environment": ["gym"]
+    },
+    {
+      "id": "smith_machine",
+      "name_zh": "史密斯机",
+      "name_en": "Smith Machine",
+      "environment": ["gym"]
+    },
+    {
+      "id": "cable_station",
+      "name_zh": "龙门架",
+      "name_en": "Cable Station",
+      "environment": ["gym"]
+    },
+    {
+      "id": "lat_pulldown",
+      "name_zh": "高位下拉",
+      "name_en": "Lat Pulldown Machine",
+      "environment": ["gym"]
+    },
+    {
+      "id": "seated_row",
+      "name_zh": "坐姿划船",
+      "name_en": "Seated Row Machine",
+      "environment": ["gym"]
+    },
+    {
+      "id": "leg_press",
+      "name_zh": "腿举机",
+      "name_en": "Leg Press Machine",
+      "environment": ["gym"]
+    },
+    {
+      "id": "chest_press",
+      "name_zh": "推胸机",
+      "name_en": "Chest Press Machine",
+      "environment": ["gym"]
+    },
+    {
+      "id": "pec_deck",
+      "name_zh": "蝴蝶机",
+      "name_en": "Pec Deck",
+      "environment": ["gym"]
+    },
+    {
+      "id": "shoulder_press_machine",
+      "name_zh": "肩推机",
+      "name_en": "Shoulder Press Machine",
+      "environment": ["gym"]
+    }
+  ]
+}

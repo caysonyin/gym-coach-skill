@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "defaults": {
+    "hypertrophy": {
+      "target_reps": "8-12",
+      "compound_sets": 3,
+      "isolation_sets": 3,
+      "rest_seconds": {
+        "compound": 120,
+        "isolation": 75
+      },
+      "weight_strategy": "Use a load that leaves about 1-3 reps in reserve while form stays stable."
+    },
+    "fat_loss": {
+      "target_reps": "10-15",
+      "compound_sets": 3,
+      "isolation_sets": 2,
+      "rest_seconds": {
+        "compound": 90,
+        "isolation": 60
+      },
+      "weight_strategy": "Use a moderate load with controlled rest and stable form."
+    }
+  },
+  "progression": {
+    "complete_top_range_all_sets": {
+      "condition": "All sets meet or exceed the top of the target rep range with stable form.",
+      "next_weight": "Increase by the smallest available increment, usually 2.5 kg for dumbbell pair or machine stack, 2.5-5 kg for barbell."
+    },
+    "complete_within_range": {
+      "condition": "Most sets stay inside the target rep range.",
+      "next_weight": "Keep the same weight and aim for more total reps or cleaner form next time."
+    },
+    "below_range": {
+      "condition": "Multiple sets fall below the bottom of the target range.",
+      "next_weight": "Keep the same weight with fewer target reps or reduce 5-10%."
+    },
+    "first_time_unknown": {
+      "condition": "No history and user does not know a working weight.",
+      "next_weight": "Choose a weight that allows 8-12 reps, with the final 2 reps clearly difficult but form unchanged."
+    }
+  }
+}
